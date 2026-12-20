@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#484032" />
+    <title>Living room · Charlie’s World</title>
+    <link rel="icon" href="data:," />
+    <script type="module" crossorigin src="../assets/index-C4TFTGIB.js"></script>
+    <link rel="modulepreload" crossorigin href="../assets/input-TBwk4s1_.js">
+    <link rel="stylesheet" crossorigin href="../assets/index-AgnFhVzm.css">
+  </head>
+  <body>
+    <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+      <symbol id="paw" viewBox="0 0 48 48">
+        <path d="M10 36c0-5 4-7 7-12 3-5 10-6 14 0 3 5 7 7 7 12 0 9-9 6-14 5-5 1-14 4-14-5Z" />
+        <ellipse cx="7" cy="20" rx="4.5" ry="6.5" transform="rotate(-25 7 20)" />
+        <ellipse cx="18" cy="10" rx="4.8" ry="7" transform="rotate(-10 18 10)" />
+        <ellipse cx="31" cy="10" rx="4.8" ry="7" transform="rotate(12 31 10)" />
+        <ellipse cx="41" cy="21" rx="4.5" ry="6.5" transform="rotate(25 41 21)" />
+      </symbol>
+      <symbol id="volume" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M3 9h4l5-4v14l-5-4H3z" />
+        <path d="M16 9q3 3 0 6M19 6q6 6 0 12" />
+      </symbol>
+      <symbol id="mute" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M3 9h4l5-4v14l-5-4H3z" />
+        <path d="m16 10 5 5m0-5-5 5" />
+      </symbol>
+      <symbol id="pin" viewBox="0 0 24 24">
+        <path
+          fill-rule="evenodd"
+          d="M12 23S3 14 3 10a9 9 0 1 1 18 0c0 4-9 13-9 13Zm0-10a3.5 3.5 0 1 0 0-7 3.5 3.5 0 1 0 0 7"
+        />
+      </symbol>
+      <symbol id="jumpIcon" viewBox="0 0 24 24"><path d="M12 17V3m-7 7 7-7 7 7M5 21h14" /></symbol>
+      <symbol id="mouse" viewBox="0 0 24 24">
+        <rect x="5" y="2" width="14" height="20" rx="7" />
+        <path d="M12 6v4" />
+      </symbol>
+    </svg>
+    <canvas aria-label="Living room and kitchen in 3D"></canvas>
+    <header>
+      <div class="brand">
+        <svg><use href="#paw" /></svg>
+        <div>Charlie’s World<small>Living room + kitchen</small></div>
+      </div>
+      <div class="tools">
+        <button id="sound" class="play" aria-label="Mute sound">
+          <svg><use href="#volume" /></svg>
+        </button>
+        <button id="help" class="play" aria-label="How to play">?</button>
+        <button id="pause" class="play" aria-label="Pause">
+          <svg viewBox="0 0 24 24"><path stroke-width="4" d="M8 6v12m8-12v12" /></svg>
+        </button>
+        <button id="mode">
+          <span class="tour"
+            ><svg class="paw"><use href="#paw" /></svg>Play as Charlie</span
+          >
+          <span class="play"
+            ><svg viewBox="0 0 24 24"><path d="m10 5-7 7 7 7M4 12h17" /></svg>Room tour</span
+          >
+        </button>
+      </div>
+    </header>
+    <footer class="tour">
+      <button id="shelf" hidden>View cabinet</button>
+      <div class="guide">
+        <span class="normal"
+          ><span class="desktop">Drag to look around &nbsp; · &nbsp; Scroll to zoom</span
+          ><span class="touch">Swipe to look around &nbsp; · &nbsp; Pinch to zoom</span></span
+        ><span class="size">Living room + kitchen &nbsp; · &nbsp; 80 cm tiles</span>
+      </div>
+      <nav aria-label="Camera views">
+        <button aria-pressed="true">
+          <svg viewBox="0 0 24 24"><path d="M3 10 12 3l9 7v10H3zM9 20v-7h6v7" /></svg>Room
+        </button>
+        <button>
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M5 10V7q0-2 2-2h10q2 0 2 2v3M7 14h10v-2a2 2 0 0 1 5 0v6H2v-6a2 2 0 0 1 5 0zM5 18v2m14-2v2"
+            /></svg
+          >Sofa
+        </button>
+        <button>
+          <svg viewBox="0 0 24 24">
+            <rect x="2" y="5" width="20" height="14" rx="2" />
+            <path d="M7 5v14m5-14v14m5-14v14M7 6v6m5-6v6m5-6v6" />
+            <path d="M7 6v6m5-6v6m5-6v6" stroke-width="3" /></svg
+          >Piano
+        </button>
+        <button>
+          <svg viewBox="0 0 24 24">
+            <rect x="2" y="4" width="20" height="13" rx="2" />
+            <path d="M8 20h8" /></svg
+          >TV
+        </button>
+        <button>
+          <svg viewBox="0 0 24 24"><path d="M21 13V3H3v18h18v-2M3 12h6m4 0h2V3M9 21v-5" /></svg>Plan
+        </button>
+      <button><svg viewBox="0 0 24 24"><path d="M3 4h18v16H3zM3 9h18M7 13h10v4H7zM7 6v1m4-1v1"/></svg>Kitchen</button></nav>
+    </footer>
+    <div class="play">
+      <aside id="care" aria-label="Charlie’s needs"><button id="hunt"></button><span id="careHint" role="status" hidden></span></aside><div id="tricks"><button id="more" aria-expanded="false">Tricks</button><div id="choices" hidden></div><button id="do"></button><button id="extra">Pee</button></div><div class="keys desktop">
+        WASD &nbsp; Move <i></i> Drag &nbsp; Look <i></i> Space &nbsp; Jump <i></i> B &nbsp; Bark
+      </div>
+      <div class="touch">
+        <div id="stick" aria-label="Movement joystick"><div></div></div>
+        <div class="actions">
+          <button id="bark">
+            <svg class="paw"><use href="#paw" /></svg>Bark
+          </button>
+          <button id="jump">
+            <svg><use href="#jumpIcon" /></svg>Jump
+          </button>
+        </div>
+      </div>
+    </div>
+    <dialog aria-labelledby="title">
+      <h2 id="title">Paused</h2>
+      <div id="instructions">
+        <p>Keep all four bars full. Eat and drink by the curtains, sleep to recover energy and pee at the sofa for bladder relief. Walk close to collect biscuits. Tap Treats for a clue.</p>
+        <p class="desktop">
+          Use WASD to move and drag to look around. Press Space to jump or B to bark.
+        </p>
+        <p class="touch">
+          Move with the joystick. Swipe on the right to look around. Tap Jump or Bark with your other
+          thumb.
+        </p>
+        <p>Press E or tap the action. Open Basket to see what you need. Collect chicken and eggs at the fridge and cups at the glass cabinet before cooking or brewing espresso. Move or choose Done to finish. Approach the sofa to sleep or pee (P), the piano bench to play, or the crate by the TV to enter. Open Tricks for fetch, zoomies, grooming, poop and night mode. Try the TV near the console and Tear near the sofa. Walk to the girl in the armchair and tap Cucumber for a snack. Find the bowls by the curtains and the vacuum near the kitchen. Move to stop riding or exploring. Charlie view switches to eye level. Reset Charlie tidies up.</p>
+      </div>
+      <button id="resume">Resume</button><button id="reset">Reset Charlie</button>
+    </dialog>
+    <div id="loading" role="status">
+      <svg class="paw"><use href="#paw" /></svg>Opening the living room…
+    </div>
+  </body>
+</html>
